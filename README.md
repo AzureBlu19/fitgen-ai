@@ -1,8 +1,8 @@
 # fitgen-ai
-An LLM-Powered Workout Recommendation System with Cloud-Edge Integration Using Huawei Cloud ModelArts
+An LLM-Powered Workout Recommendation System
 
 ## Overview
-FitGen AI is an intelligent workout recommendation system that generates personalized training plans using Large Language Models (LLMs). The system leverages Huawei Cloud ModelArts Studio to deploy DeepSeek models, providing users with adaptive workout routines tailored to their schedules, fitness levels, and goals.
+FitGen AI is an intelligent workout recommendation system that generates personalized training plans using Large Language Models (LLMs). This application leverages local LLMs via Ollama and provides a user-friendly interface powered by Streamlit, allowing users to create adaptive workout routines tailored to their schedules, fitness levels, and goals.
 
 ## Key Features
 - **Personalized Workout Plans**: Generate custom workout routines based on user constraints (days per week, hours per session, fitness level)
