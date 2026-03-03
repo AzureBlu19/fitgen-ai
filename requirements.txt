@@ -2,3 +2,5 @@ streamlit
 pandas
 python-dotenv
 groq
+scikit-learn
+numpy
