@@ -6,7 +6,7 @@ An LLM-powered, cloud–edge workout recommendation system integrating Huawei Cl
 
 ---
 
-## ✨ Highlights
+## Highlights
 
 - Personalized workout plans tailored to users' schedule, fitness level, and goals.
 - LLM-powered plan generation using DeepSeek models deployed on Huawei Cloud ModelArts.
@@ -31,7 +31,7 @@ FitGen AI generates human-readable workout programs by combining a domain-specif
 
 ---
 
-## 💡 Features
+## Features
 
 - Generate weekly workout plans from natural language inputs (e.g., "4 days/week, 45 minutes/session, beginner, fat loss").
 - Adjustable constraints: days per week, time per session, equipment, target muscle groups, and fitness experience.
@@ -41,7 +41,7 @@ FitGen AI generates human-readable workout programs by combining a domain-specif
 
 ---
 
-## 🛠 Technology Stack
+## Technology Stack
 
 - AI/ML: DeepSeek LLM (ModelArts)
 - Backend: Python (FastAPI / Flask — replace with your chosen framework)
@@ -51,7 +51,7 @@ FitGen AI generates human-readable workout programs by combining a domain-specif
 
 ---
 
-## 👩‍💻 Project Team
+## Project Team
 
 - Azul, Kennrick G.
 - Galicia, Nethanel Venedict C.
@@ -61,7 +61,7 @@ Course: Foundations of AI with Huawei MindSpore and OpenHarmony OS — Mapúa Un
 
 ---
 
-## 🔧 Getting Started (Developer)
+## Getting Started (Developer)
 
 > NOTE: This project contains cloud-specific deployment steps for Huawei ModelArts. Local development can be done against a mocked backend or an OpenAI-compatible endpoint.
 
@@ -101,7 +101,7 @@ Open the `android/` module in Android Studio, sync Gradle, and run on an emulato
 
 ---
 
-## 📦 Deployment Notes
+## Deployment Notes
 
 - Model training/inference: use Huawei ModelArts Studio to register and deploy DeepSeek models. Follow ModelArts docs for model packaging and endpoint creation.
 - Edge caching: consider caching common plans on the mobile client to reduce inference calls and improve responsiveness.
@@ -109,7 +109,7 @@ Open the `android/` module in Android Studio, sync Gradle, and run on an emulato
 
 ---
 
-## 🧪 Project Timeline (Course Timeline)
+## Project Timeline (Course Timeline)
 
 - Week 1–2: Project setup & ModelArts deployment
 - Week 3–4: Backend API integration & RAG index
@@ -117,7 +117,7 @@ Open the `android/` module in Android Studio, sync Gradle, and run on an emulato
 
 ---
 
-## 📁 Roadmap & Future Work
+## Roadmap & Future Work
 
 - Add user accounts, persistent progress tracking, and analytics
 - Fine-tune domain-specific LLM on exercise/programming corpora
@@ -126,13 +126,13 @@ Open the `android/` module in Android Studio, sync Gradle, and run on an emulato
 
 ---
 
-## ⚖️ License
+## License
 
 TBD — please add a license file (e.g., MIT, Apache-2.0) when ready.
 
 ---
 
-## ✉️ Contact
+## Contact
 
 Project lead: AzureBlu19 (https://github.com/AzureBlu19)
 
