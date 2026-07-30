@@ -16,13 +16,13 @@ An LLM-powered, cloud–edge workout recommendation system integrating Huawei Cl
 
 ---
 
-## 🚀 Quick Project Summary
+## Quick Project Summary
 
 FitGen AI generates human-readable workout programs by combining a domain-specific exercise database with an LLM that understands constraints such as available days per week, session length, and fitness level. The system is designed as a cloud-edge solution where heavy LLM inference runs on ModelArts and an Android client consumes the planned output with an intuitive UX.
 
 ---
 
-## 🗂 Architecture Overview
+## Architecture Overview
 
 1. Android (Kotlin + Jetpack Compose) — mobile client for user input, plan presentation, and progress tracking.
 2. Backend (Python) — REST API compatible with OpenAI-style endpoints to orchestrate prompts, RAG, and plan generation.
